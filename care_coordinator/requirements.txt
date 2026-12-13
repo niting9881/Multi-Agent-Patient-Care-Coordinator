@@ -1,0 +1,5 @@
+langgraph==1.0.10
+langchain-core==1.9.4
+databricks-langchain==0.23.0
+databricks-vectorsearch==0.82
+mlflow[databricks]==3.18.1
